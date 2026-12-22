@@ -1,0 +1,8 @@
+site_name: AI Text Evaluation
+
+nav:
+  - 首页: index.md
+  - Prompt 对比与评估: prompt-eval.md
+
+theme:
+  name: material
