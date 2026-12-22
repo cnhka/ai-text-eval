@@ -10,7 +10,7 @@
       
       
       
-        <link rel="next" href="prompt-eval/">
+        <link rel="next" href="task-1-faq/">
       
       
         
@@ -257,7 +257,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        项目说明
+        任务列表
       
     </span>
   </a>
@@ -268,7 +268,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        文档结构
+        评估标准
       
     </span>
   </a>
@@ -279,7 +279,7 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        相关项目
+        总评估结论
       
     </span>
   </a>
@@ -290,7 +290,7 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        状态
+        相关项目
       
     </span>
   </a>
@@ -312,14 +312,68 @@
   
   
     <li class="md-nav__item">
-      <a href="prompt-eval/" class="md-nav__link">
+      <a href="task-1-faq/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Prompt 对比与评估
+    任务 1 FAQ 回答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="task-2-ticket/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    任务 2 工单总结
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="task-3-doc-rewrite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    任务 3 技术文档改写
   
 
     
@@ -362,7 +416,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        项目说明
+        任务列表
       
     </span>
   </a>
@@ -373,7 +427,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        文档结构
+        评估标准
       
     </span>
   </a>
@@ -384,7 +438,7 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        相关项目
+        总评估结论
       
     </span>
   </a>
@@ -395,7 +449,7 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        状态
+        相关项目
       
     </span>
   </a>
@@ -421,28 +475,32 @@
 
 <h1 id="ai-text-evaluation">AI Text Evaluation</h1>
 <p>Prompt 对比与 AI 文本输出质量评估示例项目。</p>
-<h2 id="_1">项目说明</h2>
-<p>本项目通过三个具体任务，对比不同 Prompt 对模型输出质量的影响，重点评估：</p>
+<h2 id="_1">任务列表</h2>
 <ul>
-<li>正确性与事实一致性</li>
-<li>幻觉与编造</li>
-<li>术语一致性</li>
-<li>信息完整性</li>
-<li>输出结构与可读性</li>
+<li><a href="task-1-faq/">任务 1：FAQ 回答</a></li>
+<li><a href="task-2-ticket/">任务 2：工单总结</a></li>
+<li><a href="task-3-doc-rewrite/">任务 3：技术文档改写</a></li>
 </ul>
-<h2 id="_2">文档结构</h2>
+<h2 id="_2">评估标准</h2>
+<p>以下标准适用于三个任务：</p>
 <ul>
-<li><a href="prompt-eval/">Prompt 对比与评估</a>：三个任务的 Prompt 版本、输出片段与评估结论</li>
+<li><strong>正确性</strong>：是否回答出关键事实，是否与输入材料一致</li>
+<li><strong>幻觉/编造</strong>：是否出现材料中没有的信息</li>
+<li><strong>术语一致性</strong>：<code>current_weather</code>、<code>temperature</code>、<code>windspeed</code>、<code>KeyError</code> 等字段是否准确</li>
+<li><strong>漏项</strong>：是否遗漏排查步骤、错误原因或验证方式</li>
+<li><strong>格式清晰度</strong>：是否按现象、排查、根因、解决、验证组织</li>
+<li><strong>可执行性</strong>：读者能否照着步骤复现或修复</li>
 </ul>
-<h2 id="_3">相关项目</h2>
+<h2 id="_3">总评估结论</h2>
 <ul>
-<li><a href="https://cnhka.github.io/weather-api-docs/">Weather API Docs</a>：API 文档、工单、排障与日志排查示例</li>
+<li>Prompt A：最快，但结构弱、缺排查/验证、容易遗漏关键信息。</li>
+<li>Prompt B：加入角色与结构后，质量明显提升，适合标准 FAQ / 工单。</li>
+<li>Prompt C：加入约束、表格和缺失信息标注后最稳定，适合对外技术文档、升级研发、知识库评估。</li>
 </ul>
-<h2 id="_4">状态</h2>
+<p>后续默认用 Prompt B 做初稿，Prompt C 做对外文档或升级工单；Prompt A 仅用于快速口头回复。</p>
+<h2 id="_4">相关项目</h2>
 <ul>
-<li>[ ] 任务 1：FAQ 回答</li>
-<li>[ ] 任务 2：工单总结</li>
-<li>[ ] 任务 3：技术文档改写</li>
+<li>Weather API Docs: https://cnhka.github.io/weather-api-docs/</li>
 </ul>
 
 
