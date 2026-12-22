@@ -21,6 +21,7 @@ Prompt 对比与 AI 文本输出质量评估示例项目。
 ## 相关项目
 
 - Weather API Docs: https://cnhka.github.io/weather-api-docs/
+- 行业文档样例:https://cnhka.github.io/industry-doc-samples/
 
 ---
 
